@@ -1,0 +1,9 @@
+env/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.log
+output.mp4
+output_final.mp4
+speech_*.wav
